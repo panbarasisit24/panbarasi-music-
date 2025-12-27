@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #2b1055, #7597de);
+        }
+
+        .player {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            padding: 25px;
+            width: 320px;
+            border-radius: 22px;
+            text-align: center;
+            color: #fff;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+        }
+
+        .player img {
+            width: 260px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: 0 0 25px #ff4ecd;
+            animation: glow 3s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff4ecd; }
+            to { box-shadow: 0 0 30px #ff7ad9; }
+        }
+
+        .player h2 {
+            margin-top: 15px;
+            font-size: 22px;
+            font-weight: 600;
+            color: #ffb3ec;
+        }
+
+        .player p {
+            font-size: 14px;
+            color: #e0d4ff;
+            margin-bottom: 15px;
+        }
+
+        .progress {
+            background: rgba(255, 255, 255, 0.3);
+            height: 6px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 15px 0;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(to right, #ff4ecd, #9f7aea);
+            animation: progressMove 4s infinite linear;
+        }
+
+        @keyframes progressMove {
+            from { width: 0%; }
+            to { width: 100%; }
+        }
+
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-top: 10px;
+        }
+
+        .controls button {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: none;
+            font-size: 18px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .controls button:hover {
+            background: #ff4ecd;
+            color: black;
+            transform: scale(1.15);
+        }
+
+        .play {
+            background: linear-gradient(135deg, #ff4ecd, #9f7aea);
+            color: black;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="player">
+        <img src="gv.jpeg" alt="Album Image">
+        <h2>Vennilavu Saaral</h2>
+        <p>GV Prakash</p>
+
+        <div class="progress">
+            <div class="progress-bar"></div>
+        </div>
+
+        <div class="controls">
+            <button>⏮</button>
+            <button class="play">▶</button>
+            <button>⏭</button>
+        </div>
+    </div>
+
+</body>
+</html>
